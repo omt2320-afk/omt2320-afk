@@ -44,6 +44,4 @@
   <a href="mailto:omt.2320@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" height="25"></a>
 </p>
 
-<p align="center">
-  <img align="center" src="https://github-readme-stats.vercel.app/api?username=omt2320-afk&show_icons=true&theme=radical">
-</p>
+
