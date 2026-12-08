@@ -40,10 +40,10 @@
 
 <h3 align="center">Connect with me</h3>
 <p align="center">
-  <a href="YOUR_LINKEDIN_URL"><img src="https://img.shields.io/badge/linkedin-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white" height=25></a> 
-  <a href="mailto:YOUR_EMAIL@example.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" height=25></a>
+  <a href="https://www.linkedin.com/in/mahmoud-nabawi" target="_blank"><img src="https://img.shields.io/badge/linkedin-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white" height="25"></a>
+  <a href="mailto:omt.2320@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" height="25"></a>
 </p>
 
-<p align=center>
-  <img align=center src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=radical">
+<p align="center">
+  <img align="center" src="https://github-readme-stats.vercel.app/api?username=omt2320-afk&show_icons=true&theme=radical">
 </p>
